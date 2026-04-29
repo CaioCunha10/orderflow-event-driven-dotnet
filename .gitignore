@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Configurações sensíveis
+appsettings.Development.json
+appsettings.*.Local.json
+.env
+
+# Outros
+node_modules/
+.idea/
+.vscode/
+*.swp
