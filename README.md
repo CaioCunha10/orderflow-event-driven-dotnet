@@ -4,6 +4,25 @@ OrderFlow é um sistema distribuído de processamento de pedidos construído com
 
 O objetivo do projeto é demonstrar o domínio de tecnologias modernas para construção de sistemas escaláveis, resilientes e de alta performance.
 
+## Demonstração
+
+![Swagger API](docs/images/swagger-sucesso.png)
+
+### Fluxo de Eventos e Processamento
+O sistema utiliza mensageria assíncrona para garantir o desacoplamento e a escalabilidade.
+
+![Serviços e Containers](docs/images/servicos.png)
+
+### Resiliência e Concorrência
+Demonstração do controle de concorrência otimista para evitar inconsistências no estoque.
+
+![Teste de Concorrência](docs/images/concorrencia.png)
+
+### Cache Aside com Redis
+Uso de Redis para acelerar a leitura de pedidos e reduzir a carga no banco de dados.
+
+![Cache Redis](docs/images/redis.png)
+
 ## Arquitetura e Padrões
 
 - Clean Architecture: Separação clara entre Domínio, Aplicação, Infraestrutura e API.
